@@ -1,0 +1,3 @@
+baseline,overall_mean,overall_sd,low_mean,low_sd,medium_mean,medium_sd,high_mean,high_sd
+Parent-only threshold rule,81.8,6.9,82.0,12.2,83.9,6.5,80.9,12.3
+Teacher-only threshold rule,74.9,7.5,83.4,8.5,70.2,9.9,71.0,12.2
